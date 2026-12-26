@@ -1,0 +1,28 @@
+name: مشكلة أو اقتراح · Problem or idea
+description: قول حصل إيه، بالعربي أو الإنجليزي · Tell me what happened, in Arabic or English
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **ما تحطش مفتاحك هنا ولا في أي صورة. الصفحة دي أي حد بيشوفها.**
+        **Never put your key here or in a screenshot. Anyone can see this page.**
+  - type: textarea
+    id: what
+    attributes:
+      label: حصل إيه، وكنت مستني إيه؟ · What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: كنت بتكتب في أنهي برنامج؟ · Which program were you writing in?
+  - type: dropdown
+    id: windows
+    attributes:
+      label: ويندوز · Windows
+      options: ["Windows 10", "Windows 11"]
+  - type: input
+    id: version
+    attributes:
+      label: إصدار ڤورابتور · Voraptor version
+      description: من الإعدادات، عن الأداة · Settings, About
