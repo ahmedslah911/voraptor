@@ -17,7 +17,7 @@
 
 <img src="assets/nums.webp" alt="2.6 MB, one file · 24 looks · nothing to install · no ads. ملف واحد 2.6 ميجا، 24 شكل، من غير تثبيت، من غير إعلانات" width="100%">
 
-<br><br>
+<br>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/egyptian.webp"><img src="assets/egyptian.webp" alt="Egyptian Arabic, as Egypt writes it. مصري زي ما بنكتبه. A sentence said to a woman is written with every feminine ending." width="100%"></picture>
 
@@ -25,7 +25,7 @@
 <tr>
 <td width="50%" valign="top">
 
-Speak to a woman and the whole message follows: <span dir="rtl">انتي، وصلتي، عليكي</span>. No stray commas, no symbols, no diacritics. A question mark appears only when your voice asks.
+Speak to a woman and every word follows, with the final ي where Egyptians put it. No stray commas, no symbols, no diacritics. A question mark appears only when your voice asks.
 
 </td>
 <td width="50%" valign="top" dir="rtl">
@@ -44,7 +44,7 @@ Speak to a woman and the whole message follows: <span dir="rtl">انتي، وص�
 <tr>
 <td width="50%" valign="top">
 
-Say <span dir="rtl">«ترجم الكلام ده»</span>, or ask in your own words, and keep going in Arabic. What lands in the field is natural American English, and the request itself is never written.
+Ask for a translation out loud, in any wording, and keep going in Arabic. What lands in the field is natural American English, and the request itself is never written.
 
 </td>
 <td width="50%" valign="top" dir="rtl">
@@ -188,7 +188,7 @@ Every shortcut can be changed in Settings. <span dir="rtl">كل الاختصار
 
 **ليه ويندوز بيحذّرني؟** الملف لسه من غير توقيع رقمي، وويندوز بيحذّر من أي برنامج جديد مش موقّع. عشان تتأكد إن نسختك هي الأصلية، افتح PowerShell في فولدر التحميل واكتب `Get-FileHash .\Voraptor.exe` وقارن الناتج برقم SHA-256 المكتوب في [الإصدار](https://github.com/ahmedslah911/voraptor/releases/latest). لو مختلف ما تشغّلوش.
 
-**Smart App Control** على ويندوز 11 بيمنع الملف خالص، ومايكروسوفت [مش بتسمح باستثناء برنامج واحد](https://support.microsoft.com/windows/smart-app-control-faq-285ea03d-fa88-4d56-882e-6698afdb7003). ما تقفلوش عشان الأداة دي. نسخة متجر مايكروسوفت المجانية بتتجهز، واللينك هيظهر هنا.
+لو **Smart App Control** شغال على ويندوز 11 هيمنع الملف خالص، ومايكروسوفت [مش بتسمح باستثناء برنامج واحد](https://support.microsoft.com/windows/smart-app-control-faq-285ea03d-fa88-4d56-882e-6698afdb7003). ما تقفلوش عشان الأداة دي. نسخة متجر مايكروسوفت المجانية بتتجهز، واللينك هيظهر هنا.
 
 **صوتي بيروح فين؟** للمحرك اللي اخترته بس، ووقت ما تتكلم بس. **في خطة Gemini المجانية ممكن جوجل تستخدمه لتحسين منتجاتها وممكن ناس تقراه، فما تقولش عليها حاجة سرية.** التفاصيل في [سياسة الخصوصية](PRIVACY.md#سياسة-الخصوصية).
 
