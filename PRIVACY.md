@@ -6,7 +6,7 @@ Voraptor turns what you say into text and types it where your cursor is. It has 
 
 ## What leaves your PC, and where it goes
 
-Only when you dictate, and only to the speech engine you chose in Settings, with your own key:
+What you say leaves your PC only when you dictate, and goes only to the speech engine you chose in Settings, with your own key:
 
 - **The sound of that dictation.** The microphone opens when you start and closes when you finish.
 - **The text of that dictation**, when it is tidied up or translated.
@@ -16,6 +16,10 @@ The engines are Google Gemini (the default), ElevenLabs, OpenAI, Groq, or an add
 [Google Gemini API](https://ai.google.dev/gemini-api/terms), [ElevenLabs](https://elevenlabs.io/privacy-policy), [OpenAI](https://openai.com/policies/privacy-policy), [Groq](https://groq.com/privacy-policy).
 
 **On the free Gemini plan Google may use what you send to improve its products, and people may read it. Do not dictate anything secret on the free plan.**
+
+## Looking for new versions
+
+Once a day, Voraptor reads a small file on [its GitHub page](https://github.com/ahmedslah911/voraptor) to see whether there is a new version, and downloads that version when there is one. You can make it once a week or once a month, or turn it off, in Settings, under About and updates. Nothing about you or your settings is sent. As with any page you open, GitHub sees your internet address, and it sees which version of Voraptor is asking ([GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)). A copy installed from the Microsoft Store does not do this: the Store updates it.
 
 ## What stays on your PC
 
@@ -56,7 +60,7 @@ If this policy changes, the date above changes with it. Questions: [github.com/a
 
 ## إيه اللي بيخرج من جهازك، ورايح فين
 
-وقت ما تتكلم بس، وللمحرك اللي انت اخترته في الإعدادات بس، وبمفتاحك انت:
+كلامك بيخرج وقت ما تتكلم بس، وللمحرك اللي انت اخترته في الإعدادات بس، وبمفتاحك انت:
 
 - **صوت الكلام ده.** المايك بيفتح لما تبدأ ويقفل لما تخلص.
 - **نص الكلام ده**، لما بيتظبط أو بيتترجم.
@@ -65,6 +69,10 @@ If this policy changes, the date above changes with it. Questions: [github.com/a
 المحركات هي Google Gemini (الأساسي) و ElevenLabs و OpenAI و Groq، أو عنوان تكتبه انت بنفسك. واللي بيعملوه بالكلام ده في شروطهم، واللينكات بتاعتها فوق في الجزء الإنجليزي.
 
 **في الخطة المجانية من Gemini ممكن جوجل تستخدم اللي بتبعته لتحسين منتجاتها، وممكن ناس تقراه. ما تقولش أي حاجة سرية على الخطة المجانية.**
+
+## البحث عن نسخة جديدة
+
+مرة كل يوم، ڤورابتور بيقرا ملف صغير من [صفحته على جيت هاب](https://github.com/ahmedslah911/voraptor) عشان يعرف لو فيه نسخة جديدة، ولو فيه بينزّلها. تقدر تخليها كل أسبوع أو كل شهر أو تقفلها، من الإعدادات، عن الأداة والتحديثات. مفيش أي حاجة عنك أو عن إعداداتك بتتبعت. وزي أي صفحة بتفتحها، جيت هاب بيشوف عنوانك على الإنترنت، وبيشوف رقم نسخة ڤورابتور اللي بتسأل. والنسخة اللي من متجر مايكروسوفت مش بتعمل كده، المتجر هو اللي بيحدّثها.
 
 ## إيه اللي بيفضل على جهازك
 
