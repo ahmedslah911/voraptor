@@ -1,5 +1,14 @@
-<a href="https://github.com/ahmedslah911/voraptor/releases"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hero.webp"><img src="assets/hero.webp" alt="Voraptor. Say it. It’s written. اتكلم. يتكتب. The name and the tool change through eight of its looks while words are spoken." width="100%"></picture></a>
-<a href="https://github.com/ahmedslah911/voraptor/releases"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/cta-soon.webp"><img src="assets/cta-soon.webp" alt="Download opens very soon · التحميل قريب جدًا" width="100%"></picture></a>
+<a href="https://github.com/ahmedslah911/voraptor/releases"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/still/hero-dark.webp"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/still/hero-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp"><img src="assets/hero-light.webp" alt="Voraptor. Say it. It’s written. اتكلم. يتكتب. The name and the tool change slowly through four of its looks while words are spoken." width="100%"></picture></a>
+
+<br>
+
+<p align="center"><a href="https://github.com/ahmedslah911/voraptor/releases"><img src="assets/cta-soon.webp" alt="Download opens very soon · التحميل قريب جدًا" width="400"></a></p>
+
+<p align="center"><b>2.6 MB</b>, one file · nothing to install · no ads · <b>24</b> looks</p>
+<p align="center" dir="rtl">ملف واحد <b>2.6</b> ميجا · من غير تثبيت · من غير إعلانات · <b>24</b> شكل</p>
+
+<br>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -15,89 +24,55 @@
 </tr>
 </table>
 
-<img src="assets/nums.webp" alt="2.6 MB, one file · 24 looks · nothing to install · no ads. ملف واحد 2.6 ميجا، 24 شكل، من غير تثبيت، من غير إعلانات" width="100%">
-
 <br>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/egyptian.webp"><img src="assets/egyptian.webp" alt="Egyptian Arabic, as Egypt writes it. مصري زي ما بنكتبه. A sentence said to a woman is written with every feminine ending." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/egyptian-dark.webp"><img src="assets/egyptian-light.webp" alt="Egyptian Arabic, as Egypt writes it. مصري زي ما بنكتبه. A sentence said to a woman is written with every feminine ending." width="360" align="left"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Egyptian Arabic, as Egypt writes it
 
-Speak to a woman and every word follows, with the final ي where Egyptians put it. No stray commas, no symbols, no diacritics. A question mark appears only when your voice asks.
+Speak to a woman and every word follows, with the final ي where Egyptians put it. No stray commas or symbols, and a question mark only when your voice asks.
 
-</td>
-<td width="50%" valign="top" dir="rtl">
+<p dir="rtl" align="right"><b>مصري زي ما بنكتبه.</b> لو بتكلم بنت، الرسالة كلها بتتأنّث: انتي، وصلتي، عليكي. من غير فواصل ولا رموز، وعلامة الاستفهام بس لما صوتك يسأل.</p>
 
-لو بتكلم بنت، الرسالة كلها بتتأنّث: انتي، وصلتي، عليكي. من غير فواصل ولا رموز ولا تشكيل، وعلامة الاستفهام بتتكتب بس لما صوتك يكون بيسأل.
-
-</td>
-</tr>
-</table>
-
+<br clear="all">
 <br>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/translate.webp"><img src="assets/translate.webp" alt="Say it in Arabic, it’s written in English. قولها بالعربي تتكتب إنجليزي." width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/still/translate-dark.webp"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/still/translate-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/translate-dark.webp"><img src="assets/translate-light.webp" alt="Say it in Arabic, it’s written in English. قولها بالعربي تتكتب إنجليزي." width="360" align="right"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Say it in Arabic, it’s written in English
 
 Ask for a translation out loud, in any wording, and keep going in Arabic. What lands in the field is natural American English, and the request itself is never written.
 
-</td>
-<td width="50%" valign="top" dir="rtl">
+<p dir="rtl" align="right"><b>قولها بالعربي تتكتب إنجليزي.</b> قول «ترجم الكلام ده»، أو اطلبها بطريقتك، وكمّل بالعربي. اللي بيتكتب إنجليزي أمريكي طبيعي، وجملة الطلب نفسها ما بتتكتبش.</p>
 
-قول «ترجم الكلام ده»، أو اطلبها بطريقتك، وكمّل بالعربي. اللي بيتكتب إنجليزي أمريكي طبيعي، وجملة الطلب نفسها ما بتتكتبش.
-
-</td>
-</tr>
-</table>
-
+<br clear="all">
 <br>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/safe.webp"><img src="assets/safe.webp" alt="The internet drops, your words don’t. النت يقع، كلامك ما يقعش. The tool says the connection is lost, keeps the words, and writes them once it is back." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/safe-dark.webp"><img src="assets/safe-light.webp" alt="The internet drops, your words don’t. النت يقع، كلامك ما يقعش. The tool says the connection is lost, keeps the words, and writes them once it is back." width="360" align="left"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### The internet drops, your words don’t
 
 The connection fails, the mic is unplugged, the window closes. Voraptor tells you what happened in plain words, keeps what you said, and gives it back.
 
-</td>
-<td width="50%" valign="top" dir="rtl">
+<p dir="rtl" align="right"><b>النت يقع، كلامك ما يقعش.</b> النت وقع، المايك اتفصل، الشباك اتقفل. ڤورابتور بيقولك حصل إيه بكلام مفهوم، وبيحتفظ باللي قلته، ويرجّعهولك.</p>
 
-النت وقع، المايك اتفصل، الشباك اتقفل. ڤورابتور بيقولك حصل إيه بكلام مفهوم، وبيحتفظ باللي قلته، ويرجّعهولك.
-
-</td>
-</tr>
-</table>
-
+<br clear="all">
 <br>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/learn.webp"><img src="assets/learn.webp" alt="Fix a word, it remembers. صلّح الكلمة وهو يفتكرها. A misspelled name is corrected once and comes out right the next time." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/learn-dark.webp"><img src="assets/learn-light.webp" alt="Fix a word, it remembers. صلّح الكلمة وهو يفتكرها. A misspelled name is corrected once and comes out right the next time." width="360" align="right"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Fix a word, it remembers
 
 Correct a name or a term right where it was written, and next time it comes out right. Everything it learned is listed in Settings, to delete or switch off.
 
-</td>
-<td width="50%" valign="top" dir="rtl">
+<p dir="rtl" align="right"><b>صلّح الكلمة وهو يفتكرها.</b> صلّح الاسم أو المصطلح مكان ما اتكتب، والمرة الجاية يطلع صح. وكل اللي اتعلمه قدامك في الإعدادات، تمسح منه أو تقفله.</p>
 
-صلّح الاسم أو المصطلح مكان ما اتكتب، والمرة الجاية يطلع صح. وكل اللي اتعلمه قدامك في الإعدادات، تمسح منه أو تقفله.
-
-</td>
-</tr>
-</table>
-
+<br clear="all">
 <br>
 
 <h2 align="center">24 looks · 24 شكل</h2>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/grid.webp"><img src="assets/grid.webp" alt="All 24 looks listening at once: Light النور, Glass زجاج, Windows ويندوز, Berry توت, Graphite الجرافيت, Black capsule كبسولة سودا, Royal ملكي, Terminal المبرمج, Strike المعركة, Neon نيون, Future المستقبل, Pixel بيكسل, Aurora الشفق, Hologram هولوجرام, Chrome كروم, Lava لافا, Pop بوب, Magazine المجلة, Electric كهربا, Eighties التمانينات, Sea بحر, Desert صحرا, Original الأصلي, Old radio راديو زمان" width="100%"></picture>
+<p align="center"><img src="assets/grid.webp" alt="All 24 looks: Light النور, Glass زجاج, Windows ويندوز, Berry توت, Graphite الجرافيت, Black capsule كبسولة سودا, Royal ملكي, Terminal المبرمج, Strike المعركة, Neon نيون, Future المستقبل, Pixel بيكسل, Aurora الشفق, Hologram هولوجرام, Chrome كروم, Lava لافا, Pop بوب, Magazine المجلة, Electric كهربا, Eighties التمانينات, Sea بحر, Desert صحرا, Original الأصلي, Old radio راديو زمان" width="640"></p>
 
 <table>
 <tr>
@@ -116,7 +91,7 @@ Each look has its own shape, icon and way of moving with your voice, and the Set
 
 <br>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/keys.webp"><img src="assets/keys.webp" alt="One key does it all. زرار واحد يكفي لكل حاجة. Right Ctrl to speak, with the up arrow to translate, with Space to pause, with PageDown for the next look, Esc to cancel." width="100%"></picture>
+<h2 align="center">One key does it all · زرار واحد يكفي</h2>
 
 <table>
 <tr><td width="50%" valign="top">Hold <kbd>Right Ctrl</kbd>: speak, let go, it’s written</td><td width="50%" valign="top" align="right" dir="rtl"><kbd>Ctrl اليمين</kbd> مطوّل: اتكلم وسيبه يتكتب</td></tr>
@@ -221,8 +196,8 @@ Every shortcut can be changed in Settings. <span dir="rtl">كل الاختصار
 
 <br>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/still/by.webp"><img src="assets/by.webp" alt="Created by Eng. Ahmed Salah · تم الإنشاء بواسطة المهندس أحمد صلاح · Cybersecurity Specialist &amp; Instructor · Founder &amp; CEO, CySharks Community" width="100%"></picture>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/by-dark.webp"><img src="assets/by-light.webp" alt="Created by Eng. Ahmed Salah · تم الإنشاء بواسطة المهندس أحمد صلاح · Cybersecurity Specialist &amp; Instructor · Founder &amp; CEO, CySharks Community" width="600"></picture></p>
 
-<p align="center"><a href="https://www.facebook.com/ahmedslah911"><img src="assets/facebook.webp" alt="Facebook: ahmedslah911" width="20%"></a><a href="https://www.instagram.com/ahmedslah911"><img src="assets/instagram.webp" alt="Instagram: ahmedslah911" width="20%"></a><a href="https://www.linkedin.com/in/ahmedslah911"><img src="assets/linkedin.webp" alt="LinkedIn: ahmedslah911" width="20%"></a><a href="https://github.com/ahmedslah911"><img src="assets/github.webp" alt="GitHub: ahmedslah911" width="20%"></a><a href="https://www.threads.com/@ahmedslah911"><img src="assets/threads.webp" alt="Threads: ahmedslah911" width="20%"></a><a href="https://wa.me/201123754422"><img src="assets/whatsapp.webp" alt="WhatsApp +20 112 375 4422 · كلمني على واتساب" width="100%"></a></p>
+<p align="center"><a href="https://www.facebook.com/ahmedslah911"><img src="assets/facebook.webp" alt="Facebook: ahmedslah911" width="92"></a><a href="https://www.instagram.com/ahmedslah911"><img src="assets/instagram.webp" alt="Instagram: ahmedslah911" width="92"></a><a href="https://www.linkedin.com/in/ahmedslah911"><img src="assets/linkedin.webp" alt="LinkedIn: ahmedslah911" width="92"></a><a href="https://github.com/ahmedslah911"><img src="assets/github.webp" alt="GitHub: ahmedslah911" width="92"></a><a href="https://www.threads.com/@ahmedslah911"><img src="assets/threads.webp" alt="Threads: ahmedslah911" width="92"></a><br><a href="https://wa.me/201123754422"><img src="assets/whatsapp.webp" alt="WhatsApp +20 112 375 4422 · كلمني على واتساب" width="460"></a></p>
 
 <p align="center"><code>/ ahmedslah911</code></p>
